@@ -38,3 +38,18 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# --- STM32 / C++ ---
+# Build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.map
+*.list
+
+# Toolchain / IDE files
+.settings/
+.project
+.cproject
+*.launch
